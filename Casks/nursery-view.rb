@@ -16,10 +16,10 @@ cask "nursery-view" do
 
   app "Nursery View.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/Nursery View.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Nursery View.app"],
+        must_succeed: false
   end
 
   zap trash: [
