@@ -3,6 +3,7 @@
 ```bash
 brew tap v3rm0n/tap
 brew install --cask bassdrive-radio
+brew install --cask nursery-view
 ```
 
 ## LogID
