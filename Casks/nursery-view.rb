@@ -1,6 +1,6 @@
 cask "nursery-view" do
-  version "0.2.0"
-  sha256 "bcba09484e140787a8a89f18eb743567c3ae0fa778fa174c626989ba89cffcad"
+  version "0.2.1"
+  sha256 "936a9195040a96c45f8bc72a657381ba93adaba5a36d86bd17b2bef921914096"
 
   url "https://github.com/v3rm0n/nursery-view/releases/download/v#{version}/Nursery-View-macOS-arm64.zip"
   name "Nursery View"
